@@ -91,6 +91,8 @@ For more details, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Related Resources
 
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual guide linking robotics datasets, benchmarks, software, and hardware resources; this is a reference collection, not a dataset.
+
 
 ## License
 
